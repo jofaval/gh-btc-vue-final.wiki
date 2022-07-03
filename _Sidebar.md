@@ -1,1 +1,1 @@
-Final project for a Bootcamp focused on Frontend with Vue
+Final project for a Bootcamp by [Geekshubs Academy](https://bootcamp.geekshubsacademy.com/)
