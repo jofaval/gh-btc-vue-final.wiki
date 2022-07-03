@@ -1,6 +1,4 @@
-# JSON placeholder posts #
-
-A frontend webapp using vue
+A frontend webapp using vue.
 
 ## Contents
 
@@ -47,12 +45,12 @@ It's the final project from a Bootcamp for Frontend in Vue. The idea is to devel
 Deployed at [https://jofaval.github.io/gh-btc-vue-final/](https://jofaval.github.io/gh-btc-vue-final/), it's responsive and also supports PWAs.
 Managed using Gtihub Projects (beta), [BTC Geekshubs - Frontend in Vue - 2022/06](https://github.com/users/jofaval/projects/2) using a template ("Features" template) with a couple of tweaks here and there.
 
-The changes are registered at the [CHANGELOG](./CHANGELOG.md), even though is not minute perfect, it's an orientation of the project's progress. I'm pretty sure there's plenty of little details that I've left in the drawer.
+The changes are registered at the [CHANGELOG](/CHANGELOG), even though is not minute perfect, it's an orientation of the project's progress. I'm pretty sure there's plenty of little details that I've left in the drawer.
 
 ## Documentation
 [↑ Back to top](#contents)
 
-For the docs please refer to the `/docs` folder, or with [this link](./docs/README.md).
+For the docs please refer to the `/docs` folder, or with [this link](https://github.com/jofaval/gh-btc-vue-final/tree/main/docs/README.md).
 
 ## Objective
 [↑ Back to top](#contents)
@@ -101,40 +99,40 @@ Just a quick view on what's the application visual feel. I'll use the dark theme
 
 Home
 
-![Home](./docs/assets/screenshots/desktop/home.dark.png)
+![Home](https://github.com/jofaval/gh-btc-vue-final/blob/main/docs/assets/screenshots/desktop/home.dark.png)
 
 ### Author
 [↑ Back to top](#contents)
 
 Author
 
-![Author](./docs/assets/screenshots/desktop/author.dark.png)
+![Author](https://github.com/jofaval/gh-btc-vue-final/blob/main/docs/assets/screenshots/desktop/author.dark.png)
 
 ### Posts
 [↑ Back to top](#contents)
 
 Posts
 
-![Posts](./docs/assets/screenshots/desktop/posts.dark.png)
+![Posts](https://github.com/jofaval/gh-btc-vue-final/blob/main/docs/assets/screenshots/desktop/posts.dark.png)
 
 ### Post detail
 [↑ Back to top](#contents)
 
 Post detail
 
-![Post detail](./docs/assets/screenshots/desktop/post-detail.dark.png)
+![Post detail](https://github.com/jofaval/gh-btc-vue-final/blob/main/docs/assets/screenshots/desktop/post-detail.dark.png)
 
 ### User
 [↑ Back to top](#contents)
 
 User
 
-![User](./docs/assets/screenshots/desktop/user.dark.png)
+![User](https://github.com/jofaval/gh-btc-vue-final/blob/main/docs/assets/screenshots/desktop/user.dark.png)
 
 ### Contact
 [↑ Back to top](#contents)
 
-![Contact form filled](./docs/assets/screenshots/desktop/contact-filled.dark.png)
+![Contact form filled](https://github.com/jofaval/gh-btc-vue-final/blob/main/docs/assets/screenshots/desktop/contact-filled.dark.png)
 
 ## How to set it up?
 [↑ Back to top](#contents)
