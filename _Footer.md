@@ -1,1 +1,1 @@
-Webapp with frontend in Vue
+Webapp with frontend in Vue developed and managed by myself
