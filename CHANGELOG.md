@@ -1,8 +1,26 @@
-# CHANGELOG #
-
 All the changes made to this project/repository.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
+
+## 🥹 2022-07-04
+
+### Added
+
+- Adding unit tests for components and utilities alike and manually testing them.
+
+### Modified
+
+- Update the README with improvements such as, CI/CD badges, imporvements to be made, conclusions.
+- Quite some little tweaks here and there whilst uploading all of my local changes.
+- Updated the CHANGELOG with as much information as possible.
+
+### Fixed
+
+- Fixed the Github Pages deployment, no public path was specified so the root was the actual public path. Now the path will change on production.
+
+### Achieved
+
+- I've managed to complete the MVP, finally! There're improvements to be made, I'll tackle some of those along the way, but the project is finished.
 
 ## 🤪 2022-07-03
 
@@ -14,6 +32,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - Created a home page with it's necessary assets
 - Navbar now has the Vue logo in it used as a home link, only on desktop view
 - Added the pending issues that were already done.
+- Created the home page.
 
 ### Modified
 
@@ -21,6 +40,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - Contact form now has a proper validation system.
 - Finished abstracting the store into modules
 - Added documentation, documented the visual style of the application, once it was polished and finished, the conclusions, reordered the table of contents.
+- Refined the user detail page.
 
 ### Fixed
 
@@ -66,10 +86,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - Started integrating BootstrapVue components into the application.
 - Implement theme toggler and the theme base styles (mostly variables).
 - Created a ton of issues with some details I didn't contemplate at the start.
+- Defined the base CSS style of the application, kind of a neuromorphism approachm, but not quite.
 
 ### Fixed
 
 - Now the deployment is meant to happend only when the commit is validated (all tests pass).
+- Fixed the new line return, it will now go from `CRLF` to `LF` on the codebase.
 
 ## 🙂 2022-06-30
 
