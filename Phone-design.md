@@ -1,13 +1,11 @@
-# Phone theme #
-
 ## Contents
 
-1. [Home](#-home)
-1. [Author](#-author)
-1. [Posts](#-posts)
-1. [Post detail](#-post-detail)
-1. [User](#-user)
-1. [Contact](#-contact)
+1. [🛖 Home](#-home)
+1. [😎 Author](#-author)
+1. [📜 Posts](#-posts)
+1. [📰 Post detail](#-post-detail)
+1. [🧑 User](#-user)
+1. [📲 Contact](#-contact)
 
 ## 🛖 Home
 [↑ Back to top](#contents)
