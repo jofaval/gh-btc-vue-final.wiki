@@ -172,40 +172,40 @@ Just a quick view on what's the application visual feel. I'll use the dark theme
 
 Home
 
-![Home](./docs/assets/screenshots/desktop/home.dark.png)
+![Home](https://github.com/jofaval/gh-btc-vue-final/blob/main/docs/assets/screenshots/desktop/home.dark.png?raw=true)
 
 ### 😎 Author
 [⬆ Back to the section](#-quick-tour)
 
 Author
 
-![Author](./docs/assets/screenshots/desktop/author.dark.png)
+![Author](https://github.com/jofaval/gh-btc-vue-final/blob/main/docs/assets/screenshots/desktop/author.dark.png?raw=true)
 
 ### 📰 Posts
 [⬆ Back to the section](#-quick-tour)
 
 Posts
 
-![Posts](./docs/assets/screenshots/desktop/posts.dark.png)
+![Posts](https://github.com/jofaval/gh-btc-vue-final/blob/main/docs/assets/screenshots/desktop/posts.dark.png?raw=true)
 
 ### 📜 Post detail
 [⬆ Back to the section](#-quick-tour)
 
 Post detail
 
-![Post detail](./docs/assets/screenshots/desktop/post-detail.dark.png)
+![Post detail](https://github.com/jofaval/gh-btc-vue-final/blob/main/docs/assets/screenshots/desktop/post-detail.dark.png?raw=true)
 
 ### 🧑 User
 [⬆ Back to the section](#-quick-tour)
 
 User
 
-![User](./docs/assets/screenshots/desktop/user.dark.png)
+![User](https://github.com/jofaval/gh-btc-vue-final/blob/main/docs/assets/screenshots/desktop/user.dark.png?raw=true)
 
 ### 📲 Contact
 [⬆ Back to the section](#-quick-tour)
 
-![Contact form filled](./docs/assets/screenshots/desktop/contact-filled.dark.png)
+![Contact form filled](https://github.com/jofaval/gh-btc-vue-final/blob/main/docs/assets/screenshots/desktop/contact-filled.dark.png?raw=true)
 
 ## ⚙️ How to set it up?
 [⬆ Back to top](#contents)
