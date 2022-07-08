@@ -2,6 +2,37 @@ All the changes made to this project/repository.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## :raising_hand: 2022-07-08
+
+### Added
+
+- Console logs are now restricted on the production environment.
+- Error boundary, since there was no error handling at all, thanks to some feedback. 
+- Services now have error handlers via an utility
+
+### Modified
+
+- Routes now use constants as much as possible, and acknowledge the Github Pages route.
+
+## 👨‍💻 2022-07-07
+
+### Added
+
+- Implemented e2e tests with real connections to the API to be as close to production as possible.
+
+### Modified
+
+- Updated the project's documentation as to properly reflect it's final state.
+
+### Fixed
+
+- As with the unit testing, along the way I discovered some bugs that I quickly fixed, thus, proving the effectiveness of a well tested codebase.
+- Fixed cypress testing and Github Actios e2e validation, it now uses the vue cli, which is what should've been working since the start.
+
+### Achieved
+
+- All testing for this project should be, finally, complete :).
+
 ## 👨‍💻 2022-07-06
 
 ### Added
